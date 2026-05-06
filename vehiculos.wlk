@@ -16,4 +16,8 @@ object nave {
 
     method estaElElegido() = pasajeros.any({P => P.esElElegido()})
     
+    method chocar(){
+    pasajeros.forEach({P => P.saltar()})
+    pasajeros.clear()
+    }
 }
